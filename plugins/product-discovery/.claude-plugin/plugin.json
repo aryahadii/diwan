@@ -1,0 +1,18 @@
+{
+  "name": "product-discovery",
+  "version": "0.1.0",
+  "description": "Product discovery workflows and supporting PM skills.",
+  "author": {
+    "name": "Diwan"
+  },
+  "homepage": "https://github.com/aryahadii/diwan",
+  "repository": "https://github.com/aryahadii/diwan",
+  "license": "MIT",
+  "keywords": [
+    "product-discovery",
+    "product-management",
+    "discovery",
+    "experiments",
+    "assumptions"
+  ]
+}

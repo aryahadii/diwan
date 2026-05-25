@@ -1,0 +1,28 @@
+{
+  "name": "product-discovery",
+  "version": "0.1.0",
+  "description": "Product discovery workflows and supporting PM skills.",
+  "author": {
+    "name": "Diwan"
+  },
+  "license": "MIT",
+  "keywords": [
+    "product-discovery",
+    "product-management",
+    "discovery",
+    "experiments",
+    "assumptions"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Product Discovery",
+    "shortDescription": "Product discovery workflows and supporting PM skills.",
+    "longDescription": "Product Discovery bundles high-level workflows for brainstorming, full discovery, interviews, metrics setup, and feature request triage, plus the supporting lower-level PM skills those workflows route into.",
+    "developerName": "Diwan",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "brandColor": "#111827"
+  }
+}

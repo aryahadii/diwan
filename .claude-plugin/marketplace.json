@@ -1,0 +1,22 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "diwan",
+  "description": "Agentic team plugins and skills for product work.",
+  "owner": {
+    "name": "Diwan",
+    "url": "https://github.com/aryahadii/diwan"
+  },
+  "plugins": [
+    {
+      "name": "product-discovery",
+      "description": "Product discovery workflows and supporting PM skills.",
+      "version": "0.1.0",
+      "source": "./plugins/product-discovery",
+      "category": "productivity",
+      "author": {
+        "name": "Diwan"
+      },
+      "homepage": "https://github.com/aryahadii/diwan"
+    }
+  ]
+}
